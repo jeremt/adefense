@@ -1,0 +1,26 @@
+{
+	"title": "Adaverse",
+	"skills": [
+		{"theme": "Back / BDD", "description": "Je sais créer une base de donnée à partir d'un schéma"},
+		{"theme": "Back / BDD", "description": "Je sais visualiser et modifier des données dans la base de données"},
+		{"theme": "Back / BDD", "description": "Je comprends le fonctionnement d'un ORM (mapping object relationnel)"},
+		{"theme": "Back / BDD", "description": "Je comprends les avantages et les inconvénients que l'ORM apporte"},
+		{"theme": "Back / BDD", "description": "J'arrive à implémenter mon ORM dans mon code sans difficulté"},
+		{"theme": "Back / BDD", "description": "Je sais récupérer des données venant de plusieurs tables avec l'ORM (foreign keys)"},
+		{"theme": "Back / BDD", "description": "Je sais faire un CRUD de ma donnée avec mon ORM"},
+		{"theme": "Back / BDD", "description": "Je sais créer des routes api et des composants serveur dans NextJS"},
+		{"theme": "Back / BDD", "description": "Je sais implémenter ma base de donnée dans un back"},
+		{"theme": "Back / BDD", "description": "Je peux manipuler cette base de donnée dans NextJS"},
+		{"theme": "Back / BDD", "description": "Je sais créer et manipuler des forms actions"},
+		{"theme": "Back / BDD", "description": "Je peux créer une page dans NextJS"},
+		{"theme": "Front", "description": "Je comprends l'utilité du \"use client\""},
+		{"theme": "Front", "description": "Je comprends comment utiliser un useState / useEffect"},
+		{"theme": "Front", "description": "Je sais récuperer une API"},
+		{"theme": "Front", "description": "Je peux importer un composant"},
+		{"theme": "Front", "description": "Je comprends le système de route"},
+		{"theme": "Front", "description": "Je peux créer une route dynamique : `app/[slug]/page.tsx`"},
+		{"theme": "Front", "description": "Je sais comment utiliser `Link` pour naviguer entre les pages côté client"},
+		{"theme": "Front", "description": "Je sais récuperer le paramètre avec `params`"},
+		{"theme": "Front", "description": "Je sais la différence entre une route statique et dynamique"}
+	]
+}
